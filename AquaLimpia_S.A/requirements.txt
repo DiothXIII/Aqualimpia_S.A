@@ -1,0 +1,4 @@
+Numpy
+plotly
+matplotlib
+pandas
